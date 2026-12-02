@@ -4,8 +4,8 @@
 
 ## 2
 
-- meter um popud tipo o martinho.pt da musica com as musicas da minha playlist
-- pagina de hub de anuncios (tipo pagina de achievements, quando te aparece um anuncio desbloqiueias na pagina de hub, os que ainda n descobriste ficam a preto, usar login para isto)
+- meter uma pagina de sites fixes (como tenho nos bookmarks) em que so membros do MVG podem alterar
+- pagina de hub de anuncios na pagina do user profile (tipo pagina de achievements, quando te aparece um anuncio desbloqiueias na pagina de hub, os que ainda n descobriste ficam a preto)
 - meter o site com features mais caoticas
 - meter um popup random cada vez que alguem entra num jogo do gambling a fazer perguntas ridiculas (maior de 999? Gostas do RICADINHO? Rating do website. CLICK ME!) para começar a musica de fundo. Muitas só com uma resposta e no canto meter RICADINHO is not responsible for ... para cada um
 
@@ -15,6 +15,7 @@
 - easter egg de paginas mal escritas (/singup /cockbook)
 - pagina de reviews
 - fazer mailing list
+- meter um popup tipo o martinho.pt da musica com as musicas da minha playlist
 
 ## Anuncios
 
